@@ -25,5 +25,9 @@
     "google-analytics",
     "google-ads"
   ],
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://addsynapse.com/privacy",
+  "termsOfServiceUrl": "https://addsynapse.com/terms",
+  "supportUrl": "https://addsynapse.com/contact",
+  "documentationUrl": "https://addsynapse.com/docs/claude"
 }
