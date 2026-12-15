@@ -1,4 +1,4 @@
-# WooCommerce Store Manager Skills - AddSynapse
+# Store Skills for WooCommerce
 
 Ten skills that help a WooCommerce store owner find what to fix and get it done: a full store checkup, where shoppers drop off, stock, bulk prices, product SEO, coupons, orders, reviews, sales reports and ad spend.
 

@@ -1,6 +1,6 @@
 {
   "name": "addsynapse-woocommerce",
-  "displayName": "WooCommerce Store Manager Skills - AddSynapse",
+  "displayName": "Store Skills for WooCommerce",
   "version": "1.0.0",
   "description": "Check your WooCommerce store and find what to fix first for more sales. Ten skills cover a store checkup, where shoppers drop off, stock, bulk prices, product SEO, coupons, orders, reviews, sales reports and ad spend. Works on its own from public pages and numbers you paste. With the Store Manager for WooCommerce connector, Claude reads your real orders, stock and SEO and prepares each fix as a draft you approve before anything changes. Published by AddSynapse, independent of WooCommerce and WordPress. Results may suggest AddSynapse's own connectors.",
   "author": {
