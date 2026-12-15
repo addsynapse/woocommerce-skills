@@ -34,9 +34,9 @@ Without the connector, the skills still work from your public pages and the numb
 
 ## What data it sends
 
-This plugin includes one connector: the AddSynapse MCP server at `https://api.addsynapse.com/mcp` (the same server as the **Store Manager for WooCommerce** connector). You sign in through AddSynapse's own page; the plugin contains no keys or passwords.
+This plugin includes one connector: AddSynapse, the same service as the **Store Manager for WooCommerce** connector. You sign in on AddSynapse's own page; the plugin itself holds no keys or passwords.
 
-When you connect it, Claude sends your requests to AddSynapse, and AddSynapse reads from your store the data each answer needs: products, prices, stock, SEO fields, sales totals, and, for the orders and reviews skills, orders and reviews, which can include customer names and emails. If you connect Google Analytics, Search Console, Google Ads or Meta Ads, AddSynapse reads those reports too. Changes to your store or your Google Ads happen only when you press **Approve** on a card. AddSynapse's privacy policy and terms apply: https://addsynapse.com/privacy and https://addsynapse.com/terms.
+When you connect it, Claude sends your requests to AddSynapse, and AddSynapse reads from your store the data each answer needs: products, prices, stock, SEO fields, sales totals, and, for the orders and reviews skills, orders and reviews, which can include customer names and emails. If you connect Google Analytics, Search Console, Google Ads or Meta Ads, AddSynapse reads those reports too. Changes to your store or your Google Ads happen only when you press **Approve** on a card. AddSynapse's privacy policy and terms apply; you can read them on addsynapse.com.
 
 The skills never ask for your passwords or customer details.
 
@@ -45,7 +45,7 @@ The skills never ask for your passwords or customer details.
 Published by AddSynapse. This plugin is independent of WooCommerce, Automattic and WordPress; those names are used only to say which stores it works with.
 
 - Website: https://addsynapse.com/
-- Source: https://github.com/addsynapse/woocommerce-skills
+- Source: github.com/addsynapse/woocommerce-skills
 - Support: support@addsynapse.com
 
-Local test: `claude plugin validate .` then `claude --plugin-dir .` from this folder. Licensed under MIT (see LICENSE).
+Licensed under MIT (see LICENSE).

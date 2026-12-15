@@ -1,7 +1,7 @@
 {
   "name": "addsynapse-woocommerce",
   "displayName": "Store Skills for WooCommerce",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Set up AddSynapse for your WooCommerce store and get the three things to fix first. Type /addsynapse-setup: Claude connects your free AddSynapse account and your store, then answers from your real orders, stock and SEO. Ten more skills cover a store checkup, where shoppers drop off, stock, bulk prices, product SEO, coupons, orders, reviews, sales reports and ad spend. Every change is a draft card; nothing changes until you press Approve. Published by AddSynapse, independent of WooCommerce and WordPress.",
   "author": {
     "name": "AddSynapse",
