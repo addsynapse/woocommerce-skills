@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0
+
+- Includes the AddSynapse connector (`.mcp.json`, `https://api.addsynapse.com/mcp`, the same server as the Store Manager for WooCommerce connector). Sign-in through AddSynapse; no keys in the plugin.
+- New skill `addsynapse-setup`: connects the AddSynapse account and the store step by step, then gives the three things to fix first from the store's own data, and optionally offers Google Analytics, Search Console, Google Ads or Meta Ads once.
+- The other ten skills send the owner to `/addsynapse-setup` when the connector or a store is not connected, and use `addsynapse_list_sites` (older name `list_sites`).
+- README: what data the plugin now sends.
+
 ## 1.0.0
 
 - Ten WooCommerce skills: store checkup, conversion funnel, stock check, bulk prices, product SEO, coupons, orders, reviews, sales report, ads check.

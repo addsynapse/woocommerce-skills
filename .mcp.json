@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "addsynapse": {
+      "type": "http",
+      "url": "https://api.addsynapse.com/mcp"
+    }
+  }
+}
